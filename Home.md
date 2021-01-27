@@ -4,9 +4,9 @@ I have performed multiple operations on the data like
 
 a) Printing the first 75 characters in the text. b) Sorting the characters in the file and find out the unique characters count in that. c) Split the words based on our choice in the file and printing the length. d) Converting the characters to upper case, lower case.
 
-I have faced an issue with creating two subfolders in Github (Source, Documents). So, I had placed all the documents in the main branch itself.
+I had faced an issue with creating two subfolders in Github (Source, Documents). After the one to one meeting on Tuesday's class, I have got a solution and created two folders.
 
-I have attached all the screenshots that show the code snippets and output.
+Please find the links for the same below
 
 [Google Colaboration](https://colab.research.google.com/drive/15hKsvtbQCNL3mGz70tomcZkfYZzYDnbC#scrollTo=Z2dUvzRSBK1Y)
 
