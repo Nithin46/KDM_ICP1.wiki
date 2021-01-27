@@ -8,8 +8,8 @@ I have faced an issue with creating two subfolders in Github (Source, Documents)
 
 I have attached all the screenshots that show the code snippets and output.
 
-Google Colab: [Google Colaboration](https://colab.research.google.com/drive/15hKsvtbQCNL3mGz70tomcZkfYZzYDnbC#scrollTo=Z2dUvzRSBK1Y)
+[Google Colaboration](https://colab.research.google.com/drive/15hKsvtbQCNL3mGz70tomcZkfYZzYDnbC#scrollTo=Z2dUvzRSBK1Y)
 
-Github: [Github](https://github.com/Nithin46/KDM_ICP1)
+[Github](https://github.com/Nithin46/KDM_ICP1)
 
-Video: [Youtube Video](https://youtu.be/_BjGVL5jNIg)
+[Youtube Video](https://youtu.be/_BjGVL5jNIg)
